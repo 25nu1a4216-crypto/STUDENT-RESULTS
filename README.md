@@ -17,6 +17,8 @@ A modern Next.js 15 application built with TypeScript and Tailwind CSS.
   yarn install
   ```
 
+🌐 **Live Demo**: [https://studentresultms-1xh3w30.public.builtwithrocket.new](https://studentresultms-1xh3w30.public.builtwithrocket.new)
+
 2. Start the development server:
   ```bash
   npm run dev
